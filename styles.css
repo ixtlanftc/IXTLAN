@@ -1,0 +1,187 @@
+:root {
+  --teal: #00A19C;
+  --silver: #C0C0C0;
+}
+
+html { scroll-padding-top: 70px; }
+
+body {
+  background: #000000;
+  color: #fff;
+  font-family: Inter, sans-serif;
+}
+
+h1, h2, h3, .navbar-brand { font-family: Orbitron, sans-serif; }
+
+h2 {
+  border-left: 6px solid var(--teal);
+  padding-left: .75rem;
+}
+
+.navbar {
+  background: #000;
+  border-bottom: 2px solid var(--teal);
+}
+
+.hero {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 8vw, 5.5rem);
+  font-weight: 800;
+}
+
+.alt { background: #121212; }
+.text-teal { color: var(--teal); }
+.text-silver { color: var(--silver); }
+
+.btn-teal {
+  --bs-btn-bg: var(--teal);
+  --bs-btn-border-color: var(--teal);
+  --bs-btn-color: #000;
+  --bs-btn-hover-bg: #fff;
+  --bs-btn-hover-border-color: #fff;
+  --bs-btn-hover-color: #000;
+  font-weight: 600;
+}
+
+.card {
+  background: #000;
+  border: 1px solid #444;
+  transition: .25s;
+}
+
+.card:hover {
+  border-color: var(--teal);
+  transform: translateY(-6px);
+}
+
+.list-group-item, .table {
+  --bs-list-group-bg: transparent;
+  --bs-table-bg: transparent;
+}
+
+.ph {
+  aspect-ratio: 4 / 3;
+  border: 2px dashed var(--silver);
+  border-radius: 1rem;
+  display: grid;
+  place-items: center;
+  color: var(--silver);
+}
+
+.small-ph { aspect-ratio: 2 / 1; }
+
+.btn-menu {
+  color: #fff;
+  border: 1px solid var(--teal);
+  border-radius: 50px;
+  padding: .4rem 1rem;
+}
+
+.btn-menu:hover,
+.btn-menu:focus-visible {
+  background: var(--teal);
+  color: #000;
+}
+
+.lema {
+  position: relative;
+  left: 0px;
+}
+
+/* En celular se queda en su lugar para que no se salga */
+@media (max-width: 991px) {
+  .lema { left: 0 !important; }
+}
+
+/* Cada sección ocupa su propia pantalla */
+section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  border-top: 3px solid var(--teal);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px;
+}
+
+/* Contacto conserva su tamaño normal */
+#contacto {
+  min-height: auto;
+  display: block;
+}
+
+/* Portada desplazada a la izquierda, solo en pantallas grandes */
+@media (min-width: 992px) {
+  .hero .container {
+    position: relative;
+    left: -100px;
+  }
+}
+
+/* Zen Dots en títulos y nombre del menú */
+h1, h2, h3, .navbar-brand {
+  font-family: "Zen Dots", sans-serif;
+  font-weight: 400;
+}
+
+.btn, .nav-link { font-family: "Zen Dots", sans-serif; }
+
+/* Zen Dots en todo el texto */
+body, body * :not(i) {
+  font-family: "Zen Dots", sans-serif;
+}
+
+h1, h2, h3, strong, th, .btn, .fw-semibold {
+  font-weight: 400;
+}
+
+/* Borde en la portada y en las secciones, menos Contacto */
+.hero,
+section:not(#contacto) {
+  position: relative;
+}
+
+.hero::after,
+section:not(#contacto)::after {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  pointer-events: none;
+  background-image:
+    url("images/marco-si.png"), url("images/marco-sd.png"),
+    url("images/marco-ii.png"), url("images/marco-id.png");
+  background-position: left top, right top, left bottom, right bottom;
+  background-repeat: no-repeat;
+  background-size: clamp(50px, 12vw, 160px) auto;
+}
+
+/* Que el menú no tape las esquinas de la portada */
+.hero::after { top: 85px; }
+
+.emblema3d {
+  position: absolute;
+  right: 0%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 48vw;
+  height: 75vh;
+}
+
+/* En celular va debajo de los botones */
+@media (max-width: 991px) {
+  .hero { flex-direction: column; }
+  .emblema3d {
+    position: static;
+    transform: none;
+    width: 100%;
+    height: 300px;
+  }
+}

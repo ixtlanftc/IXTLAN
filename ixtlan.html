@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4.0.0/dist/model-viewer.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Dots&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Robótica Ixtlán | FTC 35733</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Orbitron:wght@600;800&display=swap" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+
+ <!-- Menú -->
+<nav class="navbar navbar-expand-xl fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#inicio">
+      <img src="images/logo2.jpeg" alt="" height="50">
+      <img src="/images/logonom.png" alt="Descripción de la imagen" height="40">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-xl-3">
+        <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
+        <li class="nav-item"><a class="nav-link" href="#robot">Robot</a></li>
+        <li class="nav-item"><a class="nav-link" href="#temporada">Temporada</a></li>
+        <li class="nav-item"><a class="nav-link" href="#comunidad">Comunidad</a></li>
+        <li class="nav-item"><a class="nav-link" href="#patrocinadores">Patrocinadores</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <!-- Portada -->
+   <model-viewer class="emblema3d" src="images/emblema.glb"
+  alt="Emblema 3D de Ixtlán STEAMex"
+  camera-orbit="0deg 90deg auto" exposure="1.1"
+  interaction-prompt="none">
+</model-viewer>
+  <header id="inicio" class="hero">
+    <div class="container">
+      <p class="text-teal fw-semibold mb-3 d-flex align-items-center justify-content- gap-2">
+  <img src="/images/logofirst.jpeg" alt="Logo de FIRST" height="50">
+  · Equipo 35733
+</p>
+      <h1 class="mb-4">
+  <img src="/images/logonom.png" alt="Robótica Ixtlán STEAMex" class="img-fluid" width="600">
+</h1>
+     <img src="/images/lema.jpeg" alt="Rise Beyond" class="lema img-fluid d-block mb-4" width="300">
+      <a href="#robot" class="btn btn-teal btn-lg me-2">Conoce el robot</a>
+      <a href="#patrocinadores" class="btn btn-outline-light btn-lg">Patrocínanos</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="nosotros" class="py-5">
+      <div class="container py-4">
+        <h2 class="mb-4">Nosotros</h2>
+        <p class="lead text-silver">[Escriban su historia: escuela, ciudad, año de inicio y misión.]</p>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 p-4">
+              <i class="bi bi-gear-wide-connected fs-1 text-teal"></i>
+              <h3 class="h5 mt-3">Mecánica</h3>
+              <p class="mb-0 text-silver">Diseño y construcción del robot.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 p-4">
+              <i class="bi bi-code-slash fs-1 text-teal"></i>
+              <h3 class="h5 mt-3">Programación</h3>
+              <p class="mb-0 text-silver">Control teleoperado y autonomo.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 p-4">
+              <i class="bi bi-megaphone fs-1 text-teal"></i>
+              <h3 class="h5 mt-3">Difusión</h3>
+              <p class="mb-0 text-silver">Comunidad, redes y patrocinios.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="robot" class="py-5 alt">
+      <div class="container py-4">
+        <h2 class="mb-4">Nuestro robot</h2>
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-6">
+            <div class="ph">Foto del robot</div>
+          </div>
+          <div class="col-lg-6">
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item"><strong>Chasis:</strong> [tipo de tracción]</li>
+              <li class="list-group-item"><strong>Mecanismos:</strong> [describan]</li>
+              <li class="list-group-item"><strong>Sensores:</strong> [lista]</li>
+              <li class="list-group-item"><strong>Software:</strong> [lenguaje y librerías]</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="temporada" class="py-5">
+      <div class="container py-4">
+        <h2 class="mb-4">Temporada</h2>
+        <div class="table-responsive">
+          <table class="table table-hover">
+            <thead>
+              <tr><th>Fecha</th><th>Evento</th><th>Resultado</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>[fecha]</td><td>[nombre del evento]</td><td>[resultado]</td></tr>
+              <tr><td>[fecha]</td><td>[nombre del evento]</td><td>[resultado]</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="comunidad" class="py-5 alt">
+      <div class="container py-4">
+        <h2 class="mb-4">Comunidad</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 p-4">
+              <i class="bi bi-people fs-1 text-teal"></i>
+              <h3 class="h5 mt-3">Actividad 1</h3>
+              <p class="mb-0 text-silver">[Qué hicieron, dónde y a cuántas personas llegaron.]</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 p-4">
+              <i class="bi bi-people fs-1 text-teal"></i>
+              <h3 class="h5 mt-3">Actividad 2</h3>
+              <p class="mb-0 text-silver">[Qué hicieron, dónde y a cuántas personas llegaron.]</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 p-4">
+              <i class="bi bi-people fs-1 text-teal"></i>
+              <h3 class="h5 mt-3">Actividad 3</h3>
+              <p class="mb-0 text-silver">[Qué hicieron, dónde y a cuántas personas llegaron.]</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="patrocinadores" class="py-5">
+      <div class="container py-4">
+        <h2 class="mb-4">Patrocinadores</h2>
+        <div class="row g-4">
+          <div class="col-6 col-md-3"><div class="ph small-ph">Logo 1</div></div>
+          <div class="col-6 col-md-3"><div class="ph small-ph">Logo 2</div></div>
+          <div class="col-6 col-md-3"><div class="ph small-ph">Logo 3</div></div>
+          <div class="col-6 col-md-3"><div class="ph small-ph">Logo 4</div></div>
+        </div>
+        <a href="#contacto" class="btn btn-teal mt-4">Quiero apoyar al equipo</a>
+      </div>
+    </section>
+
+    <section id="contacto" class="py-5 alt">
+      <div class="container py-4">
+        <h2 class="mb-4">Contacto</h2>
+        <p><i class="bi bi-envelope text-teal me-2"></i>[correo del equipo]</p>
+        <p><i class="bi bi-instagram text-teal me-2"></i>[Instagram]</p>
+        <p class="mb-0"><i class="bi bi-facebook text-teal me-2"></i>[Facebook]</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="text-center py-4 text-silver border-top border-secondary">
+    Robótica Ixtlán · FTC 35733
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+<script>
+  const emblema = document.querySelector('.emblema3d');
+
+  document.addEventListener('mousemove', e => {
+    if (!emblema) return console.log('No encontré el emblema');
+
+    const caja = emblema.getBoundingClientRect();
+    const x = (e.clientX - caja.left) / caja.width - 0.5;
+    const y = (e.clientY - caja.top) / caja.height - 0.5;
+    const encima = Math.abs(x) <= 0.5 && Math.abs(y) <= 0.5;
+
+    const horizontal = encima ? -x * 20 : 0;
+    const vertical = encima ? 90 - y * 20 : 90;
+    emblema.setAttribute('camera-orbit', `${horizontal}deg ${vertical}deg auto`);
+  });
+</script>
+</body>
+</html>
